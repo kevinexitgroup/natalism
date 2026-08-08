@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.astro/
+.DS_Store
+lead-relay/config.json
+lead-relay/data/
+lead-relay/secrets/
+lead-relay/.env
+lead-relay/.venv/
+lead-relay/__pycache__/

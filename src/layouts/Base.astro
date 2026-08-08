@@ -1,0 +1,74 @@
+---
+/* Every page renders through this layout, so meta, JSON-LD and tracking are
+   decided in exactly one place. Pass extra schema nodes per page and they are
+   folded into the same connected @graph. */
+import SEO from '@iandolan/astro-seo/SEO.astro';
+import Analytics from '@iandolan/astro-analytics/Analytics.astro';
+import { breadcrumbs, graph, organization, webPage } from '@iandolan/astro-schema';
+import { SITE } from '../config.js';
+
+interface Crumb {
+  label: string;
+  href: string;
+}
+
+interface Props {
+  title: string;
+  description: string;
+  schema?: Record<string, unknown> | Record<string, unknown>[];
+  crumbs?: Crumb[];
+  noIndex?: boolean;
+  ogImage?: string;
+}
+
+const { title, description, schema, crumbs, noIndex = false, ogImage } = Astro.props;
+
+const path = Astro.url.pathname;
+const site = SITE.domain;
+
+/* One connected @graph per page. Every node has a stable @id and references
+   the others by it, so a crawler is never left guessing whether the
+   Organization in one block is the same entity as in another. */
+const pageGraph = graph(
+  {
+    ...organization({
+      site,
+      name: SITE.name,
+      type: SITE.type,
+      email: SITE.email,
+      description: SITE.tagline,
+      logo: SITE.logo,
+      address: SITE.address,
+      sameAs: SITE.sameAs,
+    }),
+    /* taxID isn't a param astro-schema's organization() builder accepts yet;
+       merge it in directly so the EIN still ends up on the Organization node. */
+    taxID: SITE.taxID,
+  },
+  webPage({ site, path, name: title, description, breadcrumb: Boolean(crumbs) }),
+  crumbs ? breadcrumbs({ site, path, crumbs: [...crumbs, { label: title, href: path }] }) : undefined,
+  ...(Array.isArray(schema) ? schema : schema ? [schema] : [])
+);
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="/favicon.png" type="image/png" />
+    <SEO
+      title={title}
+      description={description}
+      siteName={SITE.name}
+      titleTemplate={`%s | ${SITE.name}`}
+      image={ogImage}
+      noindex={noIndex}
+      schema={pageGraph}
+    />
+    {SITE.gtmId && <Analytics gtmId={SITE.gtmId} />}
+    <slot name="head" />
+  </head>
+  <body>
+    <slot />
+  </body>
+</html>

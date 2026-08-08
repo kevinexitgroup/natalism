@@ -1,0 +1,1046 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE } from '../config.js';
+---
+
+<Base title="The Natal Conference" description={SITE.tagline}>
+  <Fragment slot="head">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+  </Fragment>
+
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#top">
+        <img src="/images/crest.png" alt="Natal Conference coat of arms" />
+        <span>Natal Conference</span>
+      </a>
+      <ul class="nav-links">
+        <li class="hide-m"><a href="#problem">The Problem</a></li>
+        <li class="hide-m"><a href="#work">What We Do</a></li>
+        <li class="hide-m"><a href="#natalcon">NatalCon</a></li>
+        <li><a class="btn btn-crimson" href="#donate" style="padding:.6em 1.4em">Donate</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div>
+        <img class="crest" src="/images/crest.png" alt="" aria-hidden="true" />
+        <span class="eyebrow">Natalism.org &nbsp;&middot;&nbsp; Austin, Texas</span>
+        <h1>The future belongs to those who <em>show&nbsp;up</em>.</h1>
+        <p class="lede">
+          We are living through the greatest population bust in human history. Governments have
+          tried everything in the standard technocratic toolset — tax incentives, subsidized
+          childcare, propaganda — and nothing has worked. We convene the people looking for what
+          will.
+        </p>
+        <div class="hero-ctas">
+          <a class="btn btn-crimson" href="#donate">Support the mission</a>
+          <a class="btn" href="#natalcon">NatalCon</a>
+        </div>
+      </div>
+
+      <figure class="chart-card">
+        <svg
+          viewBox="0 0 640 430"
+          role="img"
+          aria-label="Total fertility rate by UN SDG region, 1950 to 2100. All eight regions fall below the replacement rate of 2.1; Sub-Saharan Africa, the last to do so, crosses below in 2092."
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <g stroke="rgba(28,34,51,.11)" stroke-width="1">
+            <line x1="150" y1="350.0" x2="590" y2="350.0" stroke="rgba(28,34,51,.3)"></line>
+            <line x1="150" y1="304.3" x2="590" y2="304.3"></line>
+            <line x1="150" y1="258.6" x2="590" y2="258.6"></line>
+            <line x1="150" y1="212.9" x2="590" y2="212.9"></line>
+            <line x1="150" y1="167.1" x2="590" y2="167.1"></line>
+            <line x1="150" y1="121.4" x2="590" y2="121.4"></line>
+            <line x1="150" y1="75.7" x2="590" y2="75.7"></line>
+            <line x1="150" y1="30.0" x2="590" y2="30.0"></line>
+          </g>
+          <g fill="rgba(28,34,51,.5)" font-family="IBM Plex Mono, monospace" font-size="11">
+            <text x="600" y="354.0">0</text>
+            <text x="600" y="308.3">1</text>
+            <text x="600" y="262.6">2</text>
+            <text x="600" y="216.9">3</text>
+            <text x="600" y="171.1">4</text>
+            <text x="600" y="125.4">5</text>
+            <text x="600" y="79.7">6</text>
+            <text x="600" y="34.0">7</text>
+          </g>
+          <line x1="150" y1="254.0" x2="590" y2="254.0" stroke="#b08d3e" stroke-width="1.6" stroke-dasharray="3 4"
+          ></line>
+          <text x="590" y="246.0" text-anchor="end" fill="#b08d3e" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing=".5"
+            >REPLACEMENT FERTILITY 2.1</text
+          >
+          <line x1="367.1" y1="30" x2="367.1" y2="350" stroke="#1c2233" stroke-width="1.5" stroke-dasharray="2 4"
+          ></line>
+          <g fill="#1c2233" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing=".5">
+            <text x="374.1" y="44">YOU ARE</text>
+            <text x="374.1" y="56">HERE</text>
+          </g>
+          <g fill="none" stroke="rgba(28,34,51,.4)" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round">
+            <polyline
+              class="tfr"
+              style="--d:0.20s"
+              points="150.0,51.8 164.7,51.2 179.3,51.7 194.0,51.9 208.7,63.1 223.3,78.6 238.0,95.9 252.7,117.8 267.3,147.5 282.0,174.7 296.7,194.5 311.3,205.4 326.0,206.8 340.7,206.3 355.3,220.6 370.0,227.2 384.7,232.7 399.3,237.9 414.0,241.9 428.7,245.1 443.3,248.1 458.0,250.7 472.7,253.2 487.3,255.4 502.0,257.4 516.7,259.1 531.3,260.6 546.0,261.9 560.7,263.2 575.3,264.4 590.0,265.4"
+            ></polyline>
+            <polyline
+              class="tfr"
+              style="--d:0.33s"
+              points="150.0,77.7 164.7,72.0 179.3,66.2 194.0,65.7 208.7,74.0 223.3,89.7 238.0,106.9 252.7,120.7 267.3,134.9 282.0,149.4 296.7,161.2 311.3,171.4 326.0,181.6 340.7,193.0 355.3,204.8 370.0,214.7 384.7,222.1 399.3,228.2 414.0,233.6 428.7,238.0 443.3,242.1 458.0,245.6 472.7,248.7 487.3,251.3 502.0,253.8 516.7,256.2 531.3,257.8 546.0,259.2 560.7,260.8 575.3,262.1 590.0,263.5"
+            ></polyline>
+            <polyline
+              class="tfr"
+              style="--d:0.46s"
+              points="150.0,80.9 164.7,73.8 179.3,70.5 194.0,70.8 208.7,82.7 223.3,99.2 238.0,114.7 252.7,130.8 267.3,151.8 282.0,174.9 296.7,191.8 311.3,210.6 326.0,224.2 340.7,235.1 355.3,244.1 370.0,248.8 384.7,252.4 399.3,255.0 414.0,257.0 428.7,258.5 443.3,260.0 458.0,261.2 472.7,262.4 487.3,263.5 502.0,264.5 516.7,265.3 531.3,266.0 546.0,266.7 560.7,267.3 575.3,268.0 590.0,268.5"
+            ></polyline>
+            <polyline
+              class="tfr"
+              style="--d:0.59s"
+              points="150.0,85.2 164.7,83.6 179.3,81.9 194.0,90.3 208.7,113.7 223.3,137.7 238.0,160.5 252.7,182.2 267.3,201.8 282.0,216.6 296.7,230.8 311.3,242.9 326.0,250.3 340.7,255.6 355.3,264.6 370.0,268.5 384.7,270.4 399.3,271.4 414.0,272.0 428.7,272.6 443.3,273.0 458.0,273.2 472.7,273.6 487.3,273.9 502.0,274.1 516.7,274.1 531.3,274.3 546.0,274.3 560.7,274.4 575.3,274.6 590.0,274.7"
+            ></polyline>
+            <polyline
+              class="tfr"
+              style="--d:0.72s"
+              points="150.0,96.7 164.7,89.3 179.3,141.7 194.0,83.7 208.7,102.1 223.3,179.9 238.0,210.4 252.7,221.8 267.3,230.2 282.0,261.7 296.7,265.4 311.3,267.8 326.0,264.6 340.7,265.3 355.3,281.6 370.0,288.5 384.7,287.5 399.3,286.7 414.0,285.7 428.7,284.1 443.3,282.7 458.0,282.2 472.7,281.9 487.3,281.7 502.0,281.4 516.7,280.9 531.3,280.3 546.0,279.7 560.7,279.4 575.3,279.4 590.0,279.3"
+            ></polyline>
+            <polyline
+              class="tfr"
+              style="--d:0.85s"
+              points="150.0,205.9 164.7,195.3 179.3,185.5 194.0,209.1 208.7,216.7 223.3,247.8 238.0,262.0 252.7,262.9 267.3,260.8 282.0,265.4 296.7,267.7 311.3,264.5 326.0,259.3 340.7,266.3 355.3,276.9 370.0,275.0 384.7,275.0 399.3,275.1 414.0,275.3 428.7,275.4 443.3,275.3 458.0,275.4 472.7,275.5 487.3,275.5 502.0,275.5 516.7,275.4 531.3,275.3 546.0,275.3 560.7,275.2 575.3,275.3 590.0,275.4"
+            ></polyline>
+            <polyline
+              class="tfr"
+              style="--d:0.98s"
+              points="150.0,223.0 164.7,221.6 179.3,220.2 194.0,232.0 208.7,242.7 223.3,258.5 238.0,263.1 252.7,266.3 267.3,267.2 282.0,277.2 296.7,277.8 311.3,275.8 326.0,272.4 340.7,273.4 355.3,280.8 370.0,282.4 384.7,281.4 399.3,280.6 414.0,280.1 428.7,279.7 443.3,279.2 458.0,278.8 472.7,278.4 487.3,278.1 502.0,277.9 516.7,277.8 531.3,277.5 546.0,277.3 560.7,277.0 575.3,276.8 590.0,276.8"
+            ></polyline>
+          </g>
+          <polyline
+            class="tfr"
+            style="--d:1.11s"
+            fill="none"
+            stroke="#a3282c"
+            stroke-width="3"
+            stroke-linejoin="round"
+            stroke-linecap="round"
+            points="150.0,56.7 164.7,53.6 179.3,49.8 194.0,46.5 208.7,43.0 223.3,39.6 238.0,40.7 252.7,48.8 267.3,62.0 282.0,75.6 296.7,87.8 311.3,95.9 326.0,106.7 340.7,124.6 355.3,143.5 370.0,158.8 384.7,174.5 399.3,188.7 414.0,200.7 428.7,210.8 443.3,219.0 458.0,225.8 472.7,231.6 487.3,236.6 502.0,240.9 516.7,244.6 531.3,247.9 546.0,250.7 560.7,253.1 575.3,255.3 590.0,257.1"
+          ></polyline>
+          <circle cx="566.5" cy="254.0" r="3.5" fill="#a3282c"></circle>
+          <text x="560.5" y="245.0" text-anchor="end" fill="#a3282c" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing=".5">2092</text>
+          <g font-family="IBM Plex Mono, monospace" font-size="9" text-anchor="end" letter-spacing=".5">
+            <text x="138" y="67.8" fill="#a3282c" font-weight="500">SUB-SAHARAN AFRICA</text>
+            <line x1="141" y1="64.8" x2="150" y2="56.7" stroke="#a3282c" stroke-width=".8"></line>
+            <text x="138" y="54.8" fill="rgba(28,34,51,.62)">N. AFRICA &amp; W. ASIA</text>
+            <line x1="141" y1="51.8" x2="150" y2="51.8" stroke="rgba(28,34,51,.62)" stroke-width=".8"></line>
+            <text x="138" y="80.8" fill="rgba(28,34,51,.62)">PACIFIC ISLANDS</text>
+            <line x1="141" y1="77.8" x2="150" y2="77.7" stroke="rgba(28,34,51,.62)" stroke-width=".8"></line>
+            <text x="138" y="93.8" fill="rgba(28,34,51,.62)">C. &amp; S. ASIA</text>
+            <line x1="141" y1="90.8" x2="150" y2="80.9" stroke="rgba(28,34,51,.62)" stroke-width=".8"></line>
+            <text x="138" y="106.8" fill="rgba(28,34,51,.62)">LATIN AMERICA</text>
+            <line x1="141" y1="103.8" x2="150" y2="85.2" stroke="rgba(28,34,51,.62)" stroke-width=".8"></line>
+            <text x="138" y="119.8" fill="rgba(28,34,51,.62)">E. &amp; S.E. ASIA</text>
+            <line x1="141" y1="116.8" x2="150" y2="96.7" stroke="rgba(28,34,51,.62)" stroke-width=".8"></line>
+            <text x="138" y="208.9" fill="rgba(28,34,51,.62)">AUSTRALIA / NZ</text>
+            <line x1="141" y1="205.9" x2="150" y2="205.9" stroke="rgba(28,34,51,.62)" stroke-width=".8"></line>
+            <text x="138" y="226.0" fill="rgba(28,34,51,.62)">EUROPE &amp; N. AMERICA</text>
+            <line x1="141" y1="223.0" x2="150" y2="223.0" stroke="rgba(28,34,51,.62)" stroke-width=".8"></line>
+          </g>
+          <g font-family="IBM Plex Mono, monospace" font-size="10" fill="rgba(28,34,51,.5)" text-anchor="middle">
+            <text x="150.0" y="368">1950</text>
+            <text x="223.3" y="368">1975</text>
+            <text x="296.7" y="368">2000</text>
+            <text x="370.0" y="368">2025</text>
+            <text x="443.3" y="368">2050</text>
+            <text x="516.7" y="368">2075</text>
+            <text x="590.0" y="368">2100</text>
+          </g>
+        </svg>
+        <figcaption>
+          TOTAL FERTILITY RATE BY UN REGION, 1950&#8211;2100. EVERY REGION ON EARTH FALLS BELOW
+          REPLACEMENT BY 2092 &mdash; INCLUDING SUB-SAHARAN AFRICA, THE LAST TO CROSS. SOURCE: UN
+          WORLD POPULATION PROSPECTS 2024, MEDIUM VARIANT (SDG REGIONAL GROUPINGS).
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="problem">
+    <div class="wrap">
+      <span class="eyebrow">The Problem</span>
+      <div class="two-col" style="margin-top:16px">
+        <div>
+          <h2>Birth rates are collapsing all over the world.</h2>
+          <div class="rule-brass"></div>
+        </div>
+        <div>
+          <p style="color:var(--ink-soft)">
+            By the end of this century, nearly every country on earth will have a shrinking
+            population. Economic systems dependent on reliable growth will buckle, and thousands
+            of unique cultures will be snuffed out — not by war or catastrophe, but by empty
+            cradles.
+          </p>
+          <p style="color:var(--ink-soft);margin-top:16px">
+            This is not a problem that will be solved from the top down. It will be solved by
+            families, and by the communities that make family life possible.
+          </p>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat">
+          <b>0.72</b><span>South Korea's fertility rate — the lowest ever recorded by any nation</span>
+        </div>
+        <div class="stat">
+          <b>2 / 3</b><span>Share of humanity now living in countries below replacement fertility</span>
+        </div>
+        <div class="stat">
+          <b>~2050</b><span>When global fertility is projected to fall below replacement for the first time in history</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="wrap">
+      <span class="eyebrow">What We Do</span>
+      <h2>A gathering point for the people working on it.</h2>
+      <div class="pillars">
+        <div class="pillar">
+          <span class="eyebrow">Convene</span>
+          <h3>The Natal Conference</h3>
+          <p>
+            The flagship annual gathering in Austin: demographers, economists, physicians,
+            writers, and builders — the widest room in the world thinking seriously about
+            fertility collapse and what can be done about it.
+          </p>
+        </div>
+        <div class="pillar">
+          <span class="eyebrow">Research &amp; Educate</span>
+          <h3>Ideas Worth Testing</h3>
+          <p>
+            We publish talks, transcripts, and research from our events, and support serious
+            inquiry into what actually moves birth rates — from housing and marriage markets to
+            culture and community structure.
+          </p>
+        </div>
+        <div class="pillar">
+          <span class="eyebrow">Build</span>
+          <h3>Community</h3>
+          <p>
+            The unconference, the dinners, the projects launched in hallways. Natalism.org exists
+            so the people building family-centered institutions can find one another — and keep
+            building between conferences.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="donate">
+    <div class="wrap donate-grid">
+      <div class="donate-copy">
+        <span class="eyebrow">Support the Mission</span>
+        <h2>Fund the next generation. Literally.</h2>
+        <p>
+          Natalism.org is supported by people who believe the future is worth showing up for.
+          Your gift funds the Natal Conference, keeps our talks and research free to the public,
+          and builds the community infrastructure this movement runs on.
+        </p>
+        <p>Monthly gifts matter most — they let us plan past the next fundraising cycle.</p>
+        <p class="tax">
+          NATALISM.ORG IS A 501(C)(3) NONPROFIT ORGANIZATION. CONTRIBUTIONS ARE TAX-DEDUCTIBLE TO
+          THE EXTENT ALLOWED BY LAW. EIN: 33-1681674.
+        </p>
+      </div>
+
+      <div class="donate-box">
+        <div class="cadence" role="tablist" aria-label="Donation frequency">
+          <button id="tab-monthly" class="active" role="tab" aria-selected="true">Monthly</button>
+          <button id="tab-once" role="tab" aria-selected="false">One-time</button>
+        </div>
+
+        <div class="amounts" id="amounts"></div>
+
+        <button class="custom-btn" id="custom-btn" type="button">
+          Custom amount<small>you&rsquo;ll enter the amount at checkout</small>
+        </button>
+
+        <label class="fee-row">
+          <input type="checkbox" id="cover-fees" checked />
+          <span>Add 3% to cover processing fees so 100% of my gift reaches the mission</span>
+        </label>
+
+        <p class="impact" id="impact"></p>
+
+        <button class="btn btn-crimson" id="give-btn">Give $21 / month</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="natalcon">
+    <div class="wrap">
+      <span class="eyebrow">NatalCon</span>
+      <div class="two-col" style="margin-top:16px">
+        <div>
+          <h2>The Natal Conference</h2>
+          <div class="rule-brass"></div>
+        </div>
+        <div>
+          <p style="color:var(--ink-soft)">
+            NatalCon 2025 was held March 28 in Austin, Texas. Details for the next conference are
+            announced to the mailing list first.
+          </p>
+          <p style="margin-top:16px">
+            <a class="btn" href="https://www.youtube.com/@NatalConference">Watch past talks</a>
+          </p>
+        </div>
+      </div>
+      <p class="eyebrow" style="margin-top:48px;color:var(--brass)">Past Speakers Include</p>
+      <ul class="names">
+        <li><b>Catherine Pakaluk</b> — Hannah's Children</li>
+        <li><b>Bryan Caplan</b> — George Mason University</li>
+        <li><b>Robin Hanson</b> — Age of Em</li>
+        <li><b>Lyman Stone</b> — Institute for Family Studies</li>
+        <li><b>Razib Khan</b> — Unsupervised Learning</li>
+        <li><b>Malcolm &amp; Simone Collins</b> — Pronatalist.org</li>
+        <li><b>Balaji Srinivasan</b> — The Network State</li>
+        <li><b>Jonathan Keeperman</b> — Passage Press</li>
+        <li><b>Daniel Hess</b> — More Births</li>
+        <li><b>Gale Pooley</b> — Superabundance</li>
+        <li><b>Peachy Keenan</b> — Domestic Extremist</li>
+        <li><b>Jack Posobiec</b> — Human Events</li>
+        <li><b>Carl Benjamin</b> — Lotus Eaters</li>
+        <li><b>Scott Yenor</b> — Boise State University</li>
+        <li><b>Marty Bent</b> — TFTC</li>
+        <li><b>Yuri Bezmenov</b> — Subverting Subversion</li>
+        <li><b>Jonathan Anomaly</b> — Herasight</li>
+        <li><b>Jeremy Carl</b> — Claremont Institute</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <span class="eyebrow">Stay in the Loop</span>
+      <h2>Get conference updates.</h2>
+      <p style="color:var(--ink-soft);max-width:36em">
+        Be first to hear about the next NatalCon, new talk releases, and what the community is
+        building.
+      </p>
+      <!-- Point this form at your email provider (ConvertKit / Mailchimp / Buttondown form action) -->
+      <form
+        class="signup-form"
+        action="#"
+        method="post"
+        onsubmit="alert('Connect this form to your email provider.');return false;"
+      >
+        <input type="email" name="email" placeholder="you@example.com" required aria-label="Email address" />
+        <button class="btn btn-crimson" type="submit">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div>
+        <img src="/images/crest.png" alt="Natal Conference coat of arms" />
+        <p>
+          <a href="https://twitter.com/natalismorg">@natalismorg</a> &nbsp;&middot;&nbsp;
+          <a href="https://www.youtube.com/@NatalConference">YouTube</a>
+        </p>
+      </div>
+      <p class="fine">
+        &copy; {new Date().getFullYear()} NATALISM ORG, A 501(C)(3) NONPROFIT ORGANIZATION. NO GOODS
+        OR SERVICES ARE PROVIDED IN EXCHANGE FOR CONTRIBUTIONS UNLESS OTHERWISE NOTED. CONSULT
+        YOUR TAX ADVISOR REGARDING DEDUCTIBILITY.
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    /* Donation config — one Stripe Payment Link per amount. Blank = setup notice. */
+    const PAYMENT_LINKS = {
+      monthly: {
+        10: { base: 'https://buy.stripe.com/4gMbJ15bBbrk2Y7cMf0Ba08', fees: '' },
+        21: { base: 'https://buy.stripe.com/6oU9ATfQfcvo1U33bF0Ba09', fees: '' },
+        50: { base: 'https://buy.stripe.com/aFa8wPgUjeDwcyHeUn0Ba0a', fees: '' },
+        100: { base: 'https://buy.stripe.com/cNifZhcE33YSeGP3bF0Ba0b', fees: '' },
+      },
+      once: {
+        25: { base: 'https://buy.stripe.com/8x2cN5eMb7b40PZfYr0Ba0c', fees: '' },
+        50: { base: 'https://buy.stripe.com/28E9ATbzZ1QK9mveUn0Ba0d', fees: '' },
+        100: { base: 'https://buy.stripe.com/28EeVd5bB1QKcyHaE70Ba0e', fees: '' },
+        250: { base: 'https://buy.stripe.com/bJe9AT0Vl0MG42bdQj0Ba0f', fees: '' },
+        custom: '',
+      },
+    };
+    const IMPACT = {
+      monthly: {
+        10: 'Support the mission with a monthly gift.',
+        21: 'Support the mission with a monthly gift.',
+        50: 'Support the mission with a monthly gift.',
+        100: 'Support the mission with a monthly gift.',
+      },
+      once: {
+        25: 'Support the mission with a one-time gift.',
+        50: 'Support the mission with a one-time gift.',
+        100: 'Support the mission with a one-time gift.',
+        250: 'Support the mission with a one-time gift.',
+      },
+    };
+    const PRESETS = { monthly: [10, 21, 50, 100], once: [25, 50, 100, 250] };
+    const DEFAULT_SELECTED = { monthly: 21, once: 100 };
+
+    let cadence = 'monthly';
+    let selected = DEFAULT_SELECTED[cadence];
+
+    const amountsEl = document.getElementById('amounts');
+    const customBtn = document.getElementById('custom-btn');
+    const feesChk = document.getElementById('cover-fees');
+    const impactEl = document.getElementById('impact');
+    const giveBtn = document.getElementById('give-btn');
+    const tabM = document.getElementById('tab-monthly');
+    const tabO = document.getElementById('tab-once');
+
+    function renderAmounts() {
+      amountsEl.innerHTML = '';
+      PRESETS[cadence].forEach((v) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.innerHTML = '$' + v + (cadence === 'monthly' && v === 21 ? '<small>the replacement rate</small>' : '');
+        if (v === selected) b.classList.add('active');
+        b.addEventListener('click', () => {
+          selected = v;
+          renderAmounts();
+          update();
+        });
+        amountsEl.appendChild(b);
+      });
+    }
+    function currentAmount() {
+      return selected;
+    }
+    function update() {
+      const base = currentAmount();
+      const total = feesChk.checked ? Math.round(base * 1.03 * 100) / 100 : base;
+      const per = cadence === 'monthly' ? ' / month' : '';
+      giveBtn.textContent = base > 0 ? `Give $${total}${per}` : 'Enter an amount';
+      impactEl.textContent = IMPACT[cadence][selected] || '';
+    }
+    function setCadence(c) {
+      cadence = c;
+      customBtn.style.display = c === 'monthly' ? 'none' : 'block';
+      selected = DEFAULT_SELECTED[c];
+      tabM.classList.toggle('active', c === 'monthly');
+      tabO.classList.toggle('active', c === 'once');
+      tabM.setAttribute('aria-selected', c === 'monthly');
+      tabO.setAttribute('aria-selected', c === 'once');
+      renderAmounts();
+      update();
+    }
+    tabM.addEventListener('click', () => setCadence('monthly'));
+    tabO.addEventListener('click', () => setCadence('once'));
+    customBtn.addEventListener('click', () => {
+      const url = PAYMENT_LINKS.once.custom;
+      if (url) {
+        window.location.href = url;
+      } else {
+        alert(
+          'Custom-amount link not configured yet. Paste your Stripe customer-chooses-amount URL into PAYMENT_LINKS.once.custom.'
+        );
+      }
+    });
+    feesChk.addEventListener('change', update);
+    giveBtn.addEventListener('click', () => {
+      const row = PAYMENT_LINKS[cadence][selected];
+      const url = feesChk.checked && row.fees ? row.fees : row.base;
+      if (url) {
+        window.location.href = url;
+      } else {
+        alert(
+          'Payment link not configured yet.\n\nCreate a Stripe Payment Link for this amount and paste the URL into PAYMENT_LINKS near the bottom of index.astro.'
+        );
+      }
+    });
+
+    setCadence('monthly');
+  </script>
+</Base>
+
+<style is:global>
+  /* =====================================================================
+     BRAND FONT — Abruzzo (Fenotype), licensed via Wix; webfont in /fonts.
+     ===================================================================== */
+  @font-face {
+    font-family: 'Abruzzo';
+    src:
+      url('/fonts/abruzzo.woff2') format('woff2'),
+      url('/fonts/abruzzo.woff') format('woff');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+  }
+
+  :root {
+    --bone: #f3edde;
+    --bone-2: #ebe3cf;
+    --ink: #1c2233;
+    --ink-soft: #4a5065;
+    --crimson: #a3282c;
+    --crimson-dark: #872125;
+    --navy: #223049;
+    --brass: #b08d3e;
+    --line: rgba(28, 34, 51, 0.16);
+    --line-navy: rgba(243, 237, 222, 0.18);
+    --maxw: 1080px;
+    --display: 'Abruzzo', 'Rozha One', Georgia, serif;
+  }
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background: var(--bone);
+    color: var(--ink);
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-size: 17px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  ::selection {
+    background: var(--crimson);
+    color: var(--bone);
+  }
+  a {
+    color: var(--crimson);
+    text-decoration: none;
+  }
+  a:hover {
+    text-decoration: underline;
+  }
+  :focus-visible {
+    outline: 2px solid var(--crimson);
+    outline-offset: 3px;
+  }
+
+  .eyebrow {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.72rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--crimson);
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--display);
+    font-weight: 400;
+    line-height: 1.12;
+    letter-spacing: 0.005em;
+  }
+  .wrap {
+    max-width: var(--maxw);
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(243, 237, 222, 0.92);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 72px;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    color: var(--ink);
+  }
+  .brand:hover {
+    text-decoration: none;
+  }
+  .brand img {
+    height: 46px;
+    width: auto;
+  }
+  .brand span {
+    font-family: var(--display);
+    font-size: 1.3rem;
+    letter-spacing: 0.03em;
+  }
+  .nav-links {
+    display: flex;
+    gap: 28px;
+    align-items: center;
+    list-style: none;
+  }
+  .nav-links a {
+    color: var(--ink-soft);
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.75rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+  .nav-links a:hover {
+    color: var(--ink);
+    text-decoration: none;
+  }
+  .btn {
+    display: inline-block;
+    cursor: pointer;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.78rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    padding: 0.85em 1.9em;
+    border: 1px solid var(--ink);
+    color: var(--ink);
+    background: transparent;
+    transition:
+      background 0.18s,
+      color 0.18s,
+      border-color 0.18s;
+  }
+  .btn:hover {
+    background: var(--ink);
+    color: var(--bone);
+    text-decoration: none;
+  }
+  .btn-crimson {
+    background: var(--crimson);
+    border-color: var(--crimson);
+    color: var(--bone);
+  }
+  .btn-crimson:hover {
+    background: var(--crimson-dark);
+    border-color: var(--crimson-dark);
+    color: var(--bone);
+  }
+  @media (max-width: 720px) {
+    .nav-links li.hide-m {
+      display: none;
+    }
+    .brand span {
+      display: none;
+    }
+  }
+
+  .hero {
+    padding: 88px 0 72px;
+    border-bottom: 1px solid var(--line);
+    position: relative;
+  }
+  .hero .wrap {
+    display: grid;
+    grid-template-columns: 0.92fr 1.08fr;
+    gap: 48px;
+    align-items: center;
+  }
+  .hero .crest {
+    display: block;
+    height: 120px;
+    width: auto;
+    margin-bottom: 28px;
+  }
+  .hero h1 {
+    font-size: clamp(2.4rem, 5.2vw, 3.8rem);
+    margin: 18px 0 22px;
+    color: var(--ink);
+  }
+  .hero h1 em {
+    font-style: normal;
+    color: var(--crimson);
+  }
+  .hero p.lede {
+    font-size: 1.15rem;
+    color: var(--ink-soft);
+    max-width: 34em;
+  }
+  .hero-ctas {
+    display: flex;
+    gap: 16px;
+    margin-top: 34px;
+    flex-wrap: wrap;
+  }
+  @media (max-width: 860px) {
+    .hero .wrap {
+      grid-template-columns: 1fr;
+    }
+    .hero {
+      padding: 56px 0;
+    }
+  }
+
+  .chart-card {
+    border: 1px solid var(--line);
+    padding: 24px 20px 14px;
+    background: var(--bone-2);
+    overflow-x: auto;
+  }
+  .chart-card svg {
+    min-width: 560px;
+    display: block;
+  }
+  .chart-card figcaption {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.68rem;
+    letter-spacing: 0.1em;
+    color: var(--ink-soft);
+    margin-top: 14px;
+    line-height: 1.5;
+  }
+  .tfr {
+    stroke-dasharray: 900;
+    stroke-dashoffset: 900;
+    animation: draw 2.4s cubic-bezier(0.2, 0.7, 0.3, 1) forwards;
+    animation-delay: var(--d, 0s);
+  }
+  @keyframes draw {
+    to {
+      stroke-dashoffset: 0;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .tfr {
+      animation: none;
+      stroke-dashoffset: 0;
+    }
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  section {
+    padding: 88px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  section h2 {
+    font-size: clamp(1.7rem, 3.4vw, 2.4rem);
+    margin: 16px 0 26px;
+  }
+  .two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 56px;
+  }
+  @media (max-width: 820px) {
+    .two-col {
+      grid-template-columns: 1fr;
+    }
+  }
+  .rule-brass {
+    width: 64px;
+    height: 2px;
+    background: var(--brass);
+    margin: 22px 0 0;
+  }
+
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1px;
+    background: var(--line);
+    border: 1px solid var(--line);
+    margin-top: 44px;
+  }
+  .stat {
+    background: var(--bone);
+    padding: 28px 24px;
+  }
+  .stat b {
+    display: block;
+    font-family: var(--display);
+    font-weight: 400;
+    font-size: 2.3rem;
+    color: var(--crimson);
+    margin-bottom: 6px;
+  }
+  .stat span {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+    color: var(--ink-soft);
+    text-transform: uppercase;
+    line-height: 1.6;
+  }
+  @media (max-width: 720px) {
+    .stats {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .pillars {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 36px;
+    margin-top: 20px;
+  }
+  .pillar h3 {
+    font-size: 1.35rem;
+    margin-bottom: 12px;
+    color: var(--ink);
+  }
+  .pillar p {
+    color: var(--ink-soft);
+    font-size: 0.98rem;
+  }
+  .pillar .eyebrow {
+    display: block;
+    margin-bottom: 14px;
+    color: var(--brass);
+  }
+  @media (max-width: 820px) {
+    .pillars {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  #donate {
+    background: var(--navy);
+    color: var(--bone);
+    border-bottom: none;
+  }
+  #donate .eyebrow {
+    color: var(--brass);
+  }
+  .donate-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 64px;
+    align-items: start;
+  }
+  @media (max-width: 860px) {
+    .donate-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+  .donate-copy p {
+    color: rgba(243, 237, 222, 0.75);
+    margin-bottom: 18px;
+  }
+  .donate-copy h2 {
+    color: var(--bone);
+  }
+  .donate-copy .tax {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.7rem;
+    letter-spacing: 0.08em;
+    color: rgba(243, 237, 222, 0.55);
+    margin-top: 26px;
+    line-height: 1.7;
+  }
+
+  .donate-box {
+    border: 1px solid var(--brass);
+    padding: 34px 30px;
+    background: rgba(0, 0, 0, 0.18);
+  }
+  .cadence {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border: 1px solid var(--line-navy);
+    margin-bottom: 24px;
+  }
+  .cadence button {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.75rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    padding: 0.95em 0;
+    background: transparent;
+    border: none;
+    color: rgba(243, 237, 222, 0.6);
+    cursor: pointer;
+  }
+  .cadence button.active {
+    background: var(--bone);
+    color: var(--ink);
+  }
+  .amounts {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+  .amounts button {
+    font-family: var(--display);
+    font-size: 1.35rem;
+    color: var(--bone);
+    background: transparent;
+    border: 1px solid var(--line-navy);
+    padding: 0.65em 0 0.6em;
+    cursor: pointer;
+    transition: border-color 0.15s;
+  }
+  .amounts button small {
+    display: block;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.58rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: rgba(243, 237, 222, 0.55);
+    margin-top: 3px;
+  }
+  .amounts button:hover {
+    border-color: var(--brass);
+  }
+  .amounts button.active {
+    border-color: var(--brass);
+    background: rgba(176, 141, 62, 0.14);
+  }
+  .amounts button.active small {
+    color: var(--brass);
+  }
+  .custom-btn {
+    display: block;
+    width: 100%;
+    margin-top: 12px;
+    cursor: pointer;
+    font-family: var(--display);
+    font-size: 1.1rem;
+    color: var(--bone);
+    background: transparent;
+    border: 1px solid var(--line-navy);
+    padding: 0.7em 0 0.65em;
+    transition: border-color 0.15s;
+  }
+  .custom-btn small {
+    display: block;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.58rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: rgba(243, 237, 222, 0.55);
+    margin-top: 3px;
+  }
+  .custom-btn:hover {
+    border-color: var(--brass);
+  }
+  .fee-row {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    margin: 22px 0 6px;
+    font-size: 0.88rem;
+    color: rgba(243, 237, 222, 0.75);
+  }
+  .fee-row input {
+    margin-top: 5px;
+    accent-color: var(--crimson);
+  }
+  .impact {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.72rem;
+    letter-spacing: 0.06em;
+    color: var(--brass);
+    min-height: 2.6em;
+    margin: 14px 0 6px;
+    line-height: 1.7;
+  }
+  .donate-box .btn {
+    width: 100%;
+    text-align: center;
+    margin-top: 8px;
+    font-size: 0.85rem;
+    padding: 1.05em 0;
+  }
+
+  .names {
+    columns: 3;
+    column-gap: 40px;
+    margin-top: 30px;
+    font-size: 0.95rem;
+    color: var(--ink-soft);
+  }
+  .names li {
+    list-style: none;
+    padding: 6px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .names li b {
+    color: var(--ink);
+    font-weight: 600;
+  }
+  @media (max-width: 820px) {
+    .names {
+      columns: 2;
+    }
+  }
+  @media (max-width: 560px) {
+    .names {
+      columns: 1;
+    }
+  }
+
+  .signup-form {
+    display: flex;
+    gap: 12px;
+    margin-top: 26px;
+    max-width: 520px;
+  }
+  .signup-form input {
+    flex: 1;
+    background: transparent;
+    border: 1px solid var(--ink);
+    color: var(--ink);
+    font-family: 'Source Serif 4', serif;
+    font-size: 1rem;
+    padding: 0.85em 1em;
+    min-width: 0;
+  }
+  .signup-form input::placeholder {
+    color: var(--ink-soft);
+  }
+  @media (max-width: 560px) {
+    .signup-form {
+      flex-direction: column;
+    }
+  }
+
+  footer {
+    padding: 52px 0 60px;
+    background: var(--ink);
+    color: rgba(243, 237, 222, 0.7);
+    font-size: 0.85rem;
+  }
+  footer a {
+    color: var(--bone);
+  }
+  footer .wrap {
+    display: flex;
+    justify-content: space-between;
+    gap: 32px;
+    flex-wrap: wrap;
+    align-items: flex-start;
+  }
+  footer .fine {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.66rem;
+    letter-spacing: 0.06em;
+    line-height: 1.8;
+    max-width: 46em;
+    opacity: 0.85;
+  }
+  footer img {
+    height: 56px;
+    width: auto;
+    margin-bottom: 14px;
+    filter: none;
+  }
+</style>

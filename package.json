@@ -1,0 +1,22 @@
+{
+  "name": "dolan-seo-suite-starter",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "description": "Minimal Astro site wired to the Dolan SEO Suite.",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build && node scripts/postbuild.mjs",
+    "preview": "astro preview",
+    "analyze": "seokit-analyze \"src/pages/**/*.astro\" --site https://example.com"
+  },
+  "dependencies": {
+    "astro": "^5.0.0",
+    "@iandolan/astro-seo": "^0.1.0",
+    "@iandolan/astro-schema": "^0.1.0",
+    "@iandolan/astro-sitemap": "^0.1.0",
+    "@iandolan/astro-analytics": "^0.1.0",
+    "@iandolan/astro-analyze": "^0.1.0",
+    "@iandolan/astro-forms": "^0.1.0"
+  }
+}
